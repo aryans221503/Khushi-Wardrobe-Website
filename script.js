@@ -39,3 +39,29 @@ window.addEventListener('load', () => {
     }, 500); 
   }
 });
+
+// ===== Testimonial Slider =====
+document.addEventListener('DOMContentLoaded', () => {
+  const track = document.getElementById('testimonialTrack');
+  const prevBtn = document.querySelector('.nav-arrow-prev');
+  const nextBtn = document.querySelector('.nav-arrow-next');
+  
+  if (track && prevBtn && nextBtn) {
+    let currentIndex = 0;
+    const slidesCount = track.children.length;
+    
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex > 0) ? currentIndex - 1 : slidesCount - 1;
+      updateSlider();
+    });
+    
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex < slidesCount - 1) ? currentIndex + 1 : 0;
+      updateSlider();
+    });
+    
+    function updateSlider() {
+      track.style.transform = `translateX(-${currentIndex * 100}%)`;
+    }
+  }
+});
