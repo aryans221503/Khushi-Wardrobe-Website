@@ -118,6 +118,72 @@ ul {
 
 .nav-chevron {
   margin-top: -1px;
+  transition: transform 0.3s ease;
+}
+
+/* Dropdown Menu Styles */
+.nav-item-dropdown {
+  position: relative;
+}
+
+/* Invisible hit area to prevent losing hover when moving mouse to dropdown */
+.nav-item-dropdown::before {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 25px;
+  z-index: 10;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 20px);
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  background: var(--color-white);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  padding: 10px 0;
+  min-width: 160px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-item-dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.nav-item-dropdown:hover .nav-chevron {
+  transform: rotate(180deg);
+}
+
+.nav-links .dropdown-menu li {
+  width: 100%;
+}
+
+.nav-links .dropdown-menu a {
+  display: block;
+  padding: 10px 24px;
+  width: 100%;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links .dropdown-menu a::after {
+  display: none;
+}
+
+.nav-links .dropdown-menu a:hover {
+  background-color: var(--color-bg-warm);
+  color: var(--color-accent);
 }
 
 /* Book Now Button */
@@ -173,12 +239,12 @@ ul {
   display: grid;
   grid-template-columns: 1fr 1fr;
   min-height: 100vh;
-  padding-top: 70px;
+  padding-top: 0;
 }
 
 .hero-col {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .hero-image-wrapper {
@@ -195,42 +261,64 @@ ul {
 
 .hero-title {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
   color: #FFF;
-  font-family: 'Cormorant', var(--font-serif);
+  leading-trim: both;
+  text-edge: cap;
+  font-family: 'Cormorant';
+  font-size: clamp(48px, 4vw, 68px);
+  font-style: italic;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hero-title--left {
+  bottom: calc(50% + 30px);
+  top: auto;
+  left: 0;
+  padding-left: 10px;
+  max-width: 100%;
+  color: #FFF;
+  leading-trim: both;
+  text-edge: cap;
+  font-family: Cormorant;
   font-size: 80px;
   font-style: italic;
   font-weight: 600;
   line-height: normal;
   letter-spacing: -2.4px;
   text-transform: uppercase;
-  white-space: nowrap;
-  /* Not perfectly supported everywhere, but keeping as requested */
-  leading-trim: both;
-  text-edge: cap;
-}
-
-.hero-title--left {
-  text-align: center;
-  top: 40%; /* Move slightly up */
 }
 
 .hero-title--right {
-  text-align: center;
-  top: 60%; /* Move slightly down */
+  top: calc(50% + 130px);
+  left: 50px;
+  max-width: 100%;
+  color: #FFF;
+  leading-trim: both;
+  text-edge: cap;
+  font-family: Cormorant;
+  font-size: 80px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -2.4px;
+  text-transform: uppercase;
 }
 
 /* Ampersand between hero columns */
 .hero-ampersand {
   position: absolute;
-  top: 50%;
+  top: 57%;
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 10;
   color: #FFF;
-  font-family: "Oooh Baby", cursive;
+  leading-trim: both;
+  text-edge: cap;
+  font-family: "Oooh Baby";
   font-size: 100px;
   font-style: normal;
   font-weight: 400;
@@ -240,9 +328,6 @@ ul {
   /* Remove from grid flow */
   grid-column: 1 / -1;
   grid-row: 1 / -1;
-  /* Not perfectly supported everywhere, but keeping as requested */
-  leading-trim: both;
-  text-edge: cap;
 }
 
 
@@ -264,32 +349,36 @@ ul {
 .services-subtitle {
   color: #0A0A0A;
   text-align: center;
-  font-family: 'Geist', var(--font-sans);
+  font-family: 'Geist';
   font-size: 24px;
   font-style: normal;
   font-weight: 400;
   line-height: 40px;
   font-variant: all-small-caps;
-  leading-trim: both;
-  text-edge: cap;
+
+
   margin: 0;
   flex-shrink: 0;
   white-space: nowrap;
 }
 
 .services-heading {
+  width: max-content;
+  max-width: 100%;
   color: #0A0A0A;
-  font-family: 'Cormorant', var(--font-serif);
+  font-family: 'Cormorant';
   font-size: 80px;
   font-style: italic;
   font-weight: 300;
   line-height: normal;
   text-transform: uppercase;
-  leading-trim: both;
-  text-edge: cap;
+
+
   margin: 0;
-  text-align: right;
-  max-width: 65%;
+  text-align: left;
+  white-space: nowrap;
+  padding-right: 0px;
+  box-sizing: border-box;
 }
 
 .services-grid {
@@ -349,7 +438,7 @@ ul {
 
 .feature-title {
   color: #FFF;
-  font-family: 'Geist', var(--font-sans);
+  font-family: 'Geist';
   font-size: 40px;
   font-style: normal;
   font-weight: 500;
@@ -369,7 +458,7 @@ ul {
   background: #FFFBF5;
   color: #0A0A0A;
   text-decoration: none;
-  font-family: var(--font-sans);
+  font-family: 'Geist';
   font-size: 0.85rem;
   letter-spacing: 1px;
   font-weight: 500;
@@ -413,14 +502,14 @@ ul {
   align-items: center;
   gap: 10px;
   color: #0A0A0A;
-  font-family: 'Cormorant', var(--font-serif);
+  font-family: 'Cormorant';
   font-size: 80px;
   font-style: italic;
   font-weight: 400;
   line-height: normal;
   text-transform: uppercase;
-  leading-trim: both;
-  text-edge: cap;
+
+
   margin: 0;
   mix-blend-mode: exclusion;
 }
@@ -492,7 +581,7 @@ ul {
 
 .testimonials-heading {
   color: #FFF;
-  font-family: 'Cormorant', var(--font-serif);
+  font-family: 'Cormorant';
   font-size: clamp(3rem, 5vw, 80px);
   font-style: italic;
   font-weight: 300;
@@ -525,7 +614,7 @@ ul {
 
 .testimonial-title {
   color: #0A0A0A;
-  font-family: 'Cormorant', var(--font-serif);
+  font-family: 'Cormorant';
   font-size: 48px;
   font-style: normal;
   font-weight: 400;
@@ -537,7 +626,7 @@ ul {
 
 .testimonial-text {
   color: #818181;
-  font-family: 'Geist', var(--font-sans);
+  font-family: 'Geist';
   font-size: 24px;
   font-style: normal;
   font-weight: 400;
@@ -559,13 +648,13 @@ ul {
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  margin-top: auto; /* push footer to bottom */
+  margin-top: auto; 
 }
 
 .testimonial-author {
   color: #1F1F1F;
   text-align: left;
-  font-family: 'Geist', var(--font-sans);
+  font-family: 'Geist';
   font-size: 16px;
   font-style: normal;
   font-weight: 500;
@@ -633,7 +722,7 @@ ul {
 
 .about-heading {
   color: #0A0A0A;
-  font-family: 'Cormorant', var(--font-serif);
+  font-family: 'Cormorant';
   font-size: 80px;
   font-style: italic;
   font-weight: 400;
@@ -641,8 +730,8 @@ ul {
   text-transform: uppercase;
   margin: 0 0 150px 0;
   text-align: center;
-  leading-trim: both;
-  text-edge: cap;
+
+
 }
 
 .about-content {
@@ -688,7 +777,7 @@ ul {
 .about-description {
   width: 100%;
   color: #818181;
-  font-family: 'Geist', var(--font-sans);
+  font-family: 'Geist';
   font-size: 24px;
   font-style: normal;
   font-weight: 400;
@@ -718,7 +807,7 @@ ul {
 }
 
 .circular-text text {
-  font-family: 'Geist', var(--font-sans);
+  font-family: 'Geist';
   font-size: 19px;
   letter-spacing: 4px;
   fill: #0A0A0A;
@@ -765,13 +854,13 @@ ul {
   align-self: stretch;
   color: #0A0A0A;
   text-align: center;
-  font-family: 'Cormorant', var(--font-serif);
+  font-family: 'Cormorant';
   font-size: 80px;
   font-style: italic;
   font-weight: 400;
   line-height: normal;
-  leading-trim: both;
-  text-edge: cap;
+
+
   text-transform: uppercase;
 }
 
@@ -785,7 +874,7 @@ ul {
   background: #0A0A0A;
   color: #FFFBF5;
   text-decoration: none;
-  font-family: 'Geist', var(--font-sans);
+  font-family: 'Geist';
   font-size: 14px;
   font-weight: 500;
   letter-spacing: 0.5px;
@@ -877,45 +966,245 @@ ul {
 
 /* ===== FOOTER ===== */
 .footer {
-  background: var(--color-dark);
-  padding: 60px 48px;
-  text-align: center;
+  height: 560px;
+  align-self: stretch;
+  background: #222;
+  display: flex;
+  flex-direction: column;
+  padding: 23px 71px 0px 71px; /* Top: 23px, Right: 71px, Bottom handled by flex/margins, Left: 71px */
+  overflow: hidden;
 }
 
 .footer-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.footer-title {
-  font-family: var(--font-serif);
-  font-weight: 700;
-  font-size: clamp(2.5rem, 6vw, 6rem);
-  letter-spacing: 4px;
-  color: var(--color-white);
-  text-transform: uppercase;
-  line-height: 1.1;
-  display: inline-flex;
-  align-items: center;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0;
-}
-
-.footer-o {
-  display: inline-block;
-  width: clamp(2.5rem, 6vw, 6rem);
-  height: clamp(2.5rem, 6vw, 6rem);
-  border-radius: 50%;
-  overflow: hidden;
-  vertical-align: middle;
-  margin: 0 2px;
-}
-
-.footer-o img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Footer Title */
+.footer-title {
+  color: #FFFBF5;
+  font-family: 'Cormorant';
+  font-size: clamp(40px, 8.5vw, 150px);
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -3px;
+  margin: 0 0 71px 0; /* Only bottom margin for gap */
+  padding-top: 23px; /* 23px from the top inner edge */
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  white-space: nowrap;
+}
+
+/* 'O' orange frame */
+.footer-o-frame {
+  display: inline-flex;
+  width: 106px;
+  height: 106px;
+  padding: 6.412px;
+  align-items: center;
+  justify-content: center;
+  gap: 9.16px;
+  aspect-ratio: 1/1;
+  border-radius: 54.958px;
+  background: #E3572B;
+  vertical-align: middle;
+  margin: 0 -2px;
+  position: relative;
+  top: -8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.footer-o-frame:hover {
+  transform: scale(1.08);
+}
+
+/* Circle inside frame */
+.footer-o-circle {
+  position: relative;
+  width: 96.176px;
+  height: 96.176px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Circular Text */
+.footer-o-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(90deg);
+  width: 100%;
+  height: 100%;
+}
+
+.footer-o-text text {
+  font-family: 'Outfit';
+  font-size: 10.992px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 2px;
+  fill: #FFF;
+  text-transform: uppercase;
+}
+
+@keyframes rotateText {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Arrow SVG */
+.footer-o-arrow {
+  width: 21.983px;
+  height: 21.983px;
+  z-index: 2;
+}
+
+/* Divider */
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 251, 245, 0.30);
+  margin-top: 48px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 40px;
+  flex: 1;
+}
+
+/* Left: Logo + Tagline */
+.footer-bottom-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-image-logo {
+  width: 150px;
+  height: 81px;
+  display: block;
+  object-fit: contain;
+}
+
+.footer-tagline {
+  color: rgba(255, 251, 245, 0.50);
+  font-family: 'Geist';
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin: 0;
+}
+
+/* Right: Nav + Socials */
+.footer-bottom-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 32px;
+}
+
+.footer-nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-nav a {
+  color: rgba(255, 251, 245, 0.60);
+  font-family: 'Geist';
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color: #FFFBF5;
+}
+
+/* Social Icons */
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social-icon {
+  display: flex;
+  padding: 16px;
+  align-items: flex-start;
+  gap: 8px;
+  border-radius: 60px;
+  border: 1px solid #DCDCDC;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-social-icon:hover {
+  border-color: #FFFBF5;
+  transform: translateY(-2px);
+}
+
+.footer-social-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Credits */
+.footer-credits {
+  text-align: center;
+  color: #FFFBF5;
+  font-family: 'Geist';
+  font-size: 10px;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.2px;
+  padding-bottom: 20px;
+  margin-top: auto;
+  position: relative;
+}
+
+.footer-credits a {
+  color: #FFFBF5;
+  font-family: 'Geist';
+  font-size: 10px;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.2px;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+  transition: opacity 0.3s ease;
+}
+
+.footer-credits a:hover {
+  opacity: 0.8;
 }
 
 

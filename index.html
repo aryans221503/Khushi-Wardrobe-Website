@@ -9,8 +9,7 @@
   <title>Khushi's Wardrobe | Fashion Designer & Makeup Artist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Oooh+Baby&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Oooh+Baby&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600&family=Outfit:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -37,7 +36,7 @@
 
     <ul class="nav-links" id="navLinks">
       <li><a href="#hero">Home</a></li>
-      <li>
+      <li class="nav-item-dropdown">
         <a href="#services" class="nav-link-dropdown">
           Services
           <svg class="nav-chevron" viewBox="0 0 12 8" width="10" height="7" fill="none" stroke="currentColor"
@@ -45,6 +44,11 @@
             <path d="M1 6 L6 1 L11 6" />
           </svg>
         </a>
+        <ul class="dropdown-menu">
+          <li><a href="fashion.html">Fashion</a></li>
+          <li><a href="#services">Makeup</a></li>
+          <li><a href="#services">Exclusive</a></li>
+        </ul>
       </li>
       <li><a href="#about">Academy</a></li>
     </ul>
@@ -82,14 +86,14 @@
   <section class="services" id="services">
     <div class="services-header">
       <h3 class="services-subtitle">WHAT WE OFFER</h3>
-      <h2 class="services-heading">EVERYTHING YOU NEED TO LOOK YOUR BEST</h2>
+      <h2 class="services-heading">EVERYTHING YOU NEED<br>TO LOOK YOUR BEST</h2>
     </div>
     <div class="services-grid">
       <div class="feature-card">
         <img src="images/gallery-3.png" alt="Fashion" class="feature-img">
         <div class="feature-overlay">
           <h3 class="feature-title">Fashion</h3>
-          <a href="#" class="feature-btn">EXPLORE</a>
+          <a href="fashion.html" class="feature-btn">EXPLORE</a>
         </div>
       </div>
       <div class="feature-card">
@@ -227,7 +231,7 @@
           <svg class="circular-text" viewBox="0 0 160 160" width="160" height="160">
             <path id="circlePath" d="M 80, 80 m -50, 0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0" fill="none" />
             <text>
-              <textPath href="#circlePath" startOffset="0%" textLength="314">CONTACT US . CONTACT US . </textPath>
+              <textPath href="#circlePath" startOffset="0%" textLength="314">CONTACT&nbsp;&nbsp;US&nbsp;&nbsp;&middot;&nbsp;&nbsp;CONTACT&nbsp;&nbsp;US&nbsp;&nbsp;&middot;&nbsp;&nbsp;</textPath>
             </text>
           </svg>
           <svg class="contact-arrow" xmlns="http://www.w3.org/2000/svg" width="37" height="37" viewBox="0 0 37 37"
@@ -312,9 +316,88 @@
   <!-- ===== FOOTER ===== -->
   <footer class="footer" id="footer">
     <div class="footer-inner">
+      <!-- Footer Title -->
       <h2 class="footer-title">
-        KHUSHI'S WARDR<span class="footer-o"><img src="images/gallery-4.png" alt="O"></span>BE
+        KHUSHI'S WARDR<span class="footer-o-frame"><span class="footer-o-circle">
+          <svg class="footer-o-text" viewBox="0 0 100 100" width="100" height="100">
+            <path id="footerCirclePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="none" />
+            <text>
+              <textPath href="#footerCirclePath" startOffset="0%" textLength="220" spacing="auto">CONTACT&nbsp;&nbsp;US&nbsp;&nbsp;&middot;&nbsp;&nbsp;CONTACT&nbsp;&nbsp;US&nbsp;&nbsp;&middot;&nbsp;&nbsp;</textPath>
+            </text>
+          </svg>
+          <svg class="footer-o-arrow" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <path d="M4.58077 17.4033L17.4043 4.57979" stroke="white" stroke-width="1.37395" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6.4127 4.57969L17.4043 4.57969L17.4043 15.5713" stroke="white" stroke-width="1.37395" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span></span>BE
       </h2>
+
+      <!-- Divider -->
+      <div class="footer-divider"></div>
+
+      <!-- Bottom Section -->
+      <div class="footer-bottom">
+        <!-- Left: Logo + Tagline -->
+        <div class="footer-bottom-left">
+          <div class="footer-logo-block">
+            <img src="images/footer-logo.png" alt="Khushi's Wardrobe Logo" class="footer-image-logo">
+          </div>
+          <p class="footer-tagline">Designing outfits. Creating flawless looks.</p>
+        </div>
+
+        <!-- Right: Nav + Socials -->
+        <div class="footer-bottom-right">
+          <nav class="footer-nav">
+            <a href="#hero">HOME</a>
+            <a href="fashion.html">FASHION</a>
+            <a href="#services">MAKEUP</a>
+            <a href="#services">EXCLUSIVE</a>
+            <a href="#about">ACADEMY</a>
+          </nav>
+          <div class="footer-socials">
+            <!-- X (Twitter) -->
+            <a href="#" class="footer-social-icon" aria-label="X">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <g clip-path="url(#clip0_68_1043)">
+                  <mask id="mask0_68_1043" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+                    <path d="M24 0H0V24H24V0Z" fill="white"/>
+                  </mask>
+                  <g mask="url(#mask0_68_1043)">
+                    <path d="M16.6839 4.6875H19.1649L13.7446 10.8825L20.1211 19.3125H15.1284L11.2179 14.1998L6.74338 19.3125H4.26091L10.0584 12.6863L3.94141 4.6875H9.06088L12.5956 9.36075L16.6839 4.6875ZM15.8131 17.8275H17.1879L8.31388 6.0945H6.83863L15.8131 17.8275Z" fill="#FFFBF5"/>
+                  </g>
+                </g>
+                <defs>
+                  <clipPath id="clip0_68_1043">
+                    <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+            <!-- Facebook -->
+            <a href="#" class="footer-social-icon" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12.0137 1.99902C6.49067 1.99902 2.01367 6.47602 2.01367 11.999C2.01367 16.814 5.45868 20.888 10.0147 21.804L10.0137 14.999H8.01367V11.999H10.0137V8.99902C10.0247 7.36502 11.3147 6.01802 13.0137 5.99902H16.0137V8.99902C16.0137 8.99902 14.3097 8.99902 14.0137 8.99902C13.4947 8.99802 13.0137 9.42902 13.0137 9.99902V11.999H16.0137L15.0137 14.999H13.0137L13.0207 21.961C18.0527 21.439 22.0137 17.169 22.0137 11.999C22.0137 6.47602 17.5367 1.99902 12.0137 1.99902Z" fill="#FFFBF5"/>
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" class="footer-social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <g clip-path="url(#clip0_68_1047)">
+                  <path d="M12 2C14.717 2 15.056 2.01 16.122 2.06C17.187 2.11 17.912 2.277 18.55 2.525C19.21 2.779 19.766 3.123 20.322 3.678C20.8305 4.1779 21.224 4.78259 21.475 5.45C21.722 6.087 21.89 6.813 21.94 7.878C21.987 8.944 22 9.283 22 12C22 14.717 21.99 15.056 21.94 16.122C21.89 17.187 21.722 17.912 21.475 18.55C21.2247 19.2178 20.8311 19.8226 20.322 20.322C19.822 20.8303 19.2173 21.2238 18.55 21.475C17.913 21.722 17.187 21.89 16.122 21.94C15.056 21.987 14.717 22 12 22C9.283 22 8.944 21.99 7.878 21.94C6.813 21.89 6.088 21.722 5.45 21.475C4.78233 21.2245 4.17753 20.8309 3.678 20.322C3.16941 19.8222 2.77593 19.2175 2.525 18.55C2.277 17.913 2.11 17.187 2.06 16.122C2.013 15.056 2 14.717 2 12C2 9.283 2.01 8.944 2.06 7.878C2.11 6.812 2.277 6.088 2.525 5.45C2.77524 4.78218 3.1688 4.17732 3.678 3.678C4.17767 3.16923 4.78243 2.77573 5.45 2.525C6.088 2.277 6.812 2.11 7.878 2.06C8.944 2.013 9.283 2 12 2ZM12 7C10.6739 7 9.40215 7.52678 8.46447 8.46447C7.52678 9.40215 7 10.6739 7 12C7 13.3261 7.52678 14.5979 8.46447 15.5355C9.40215 16.4732 10.6739 17 12 17C13.3261 17 14.5979 16.4732 15.5355 15.5355C16.4732 14.5979 17 13.3261 17 12C17 10.6739 16.4732 9.40215 15.5355 8.46447C14.5979 7.52678 13.3261 7 12 7ZM18.5 6.75C18.5 6.41848 18.3683 6.10054 18.1339 5.86612C17.8995 5.6317 17.5815 5.5 17.25 5.5C16.9185 5.5 16.6005 5.6317 16.3661 5.86612C16.1317 6.10054 16 6.41848 16 6.75C16 7.08152 16.1317 7.39946 16.3661 7.63388C16.6005 7.8683 16.9185 8 17.25 8C17.5815 8 17.8995 7.8683 18.1339 7.63388C18.3683 7.39946 18.5 7.08152 18.5 6.75ZM12 9C12.7956 9 13.5587 9.31607 14.1213 9.87868C14.6839 10.4413 15 11.2044 15 12C15 12.7956 14.6839 13.5587 14.1213 14.1213C13.5587 14.6839 12.7956 15 12 15C11.2044 15 10.4413 14.6839 9.87868 14.1213C9.31607 13.5587 9 12.7956 9 12C9 11.2044 9.31607 10.4413 9.87868 9.87868C10.4413 9.31607 11.2044 9 12 9Z" fill="#FFFBF5"/>
+                </g>
+                <defs>
+                  <clipPath id="clip0_68_1047">
+                    <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Credits -->
+      <div class="footer-credits">Designed & Developed by <a href="#">thedesigners</a></div>
     </div>
   </footer>
 
