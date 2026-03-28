@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khushi's Wardrobe | Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Oooh+Baby&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fashion.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg class="nav-logo-icon" viewBox="0 0 40 48" width="32" height="38" fill="none">
+        <path d="M4 44 L4 4 L8 4 L8 20 L24 4 L30 4 L14 20 L32 44 L26 44 L10 22 L8 24 L8 44 Z" stroke="#c9a87c" stroke-width="1.2" fill="none" style="font-style: italic" />
+        <path d="M6 46 L6 6 L9 6 L9 19 L26 3 L31 3 L15 19 L33 46 L27 46 L11 21 L9 23 L9 46 Z" fill="#c9a87c" opacity="0.15" />
+      </svg>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-item-dropdown">
+        <a href="#services" class="nav-link-dropdown">
+          Services
+          <svg class="nav-chevron" viewBox="0 0 12 8" width="10" height="7" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M1 6 L6 1 L11 6" />
+          </svg>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="fashion.html">Fashion</a></li>
+          <li><a href="index.html#services">Makeup</a></li>
+          <li><a href="index.html#services">Exclusive</a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#about">Academy</a></li>
+    </ul>
+
+    <a href="#" class="nav-book-btn">
+      Book Now
+      <svg class="whatsapp-icon" viewBox="0 0 24 24" width="20" height="20">
+        <circle cx="12" cy="12" r="12" fill="#25D366" />
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="white" />
+      </svg>
+    </a>
+  </nav>
+
+  <!-- ===== FASHION HERO ===== -->
+  <section class="fashion-hero">
+    <h1 class="fashion-hero-title">
+      DESIGNED FOR THE DAYS<br>YOU WANT TO GET IT RIGHT
+    </h1>
+  </section>
+
+  <script src="fashion.js"></script>
+</body>
+</html>

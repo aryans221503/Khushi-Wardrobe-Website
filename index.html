@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Khushi's Wardrobe — Fashion Designer & Makeup Artist specializing in bridal, engagement, wedding, and reception looks.">
+  <title>Khushi's Wardrobe | Fashion Designer & Makeup Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Oooh+Baby&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600&family=Outfit:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">
+      <!-- Calligraphic K logo in gold -->
+      <svg class="nav-logo-icon" viewBox="0 0 40 48" width="32" height="38" fill="none">
+        <path d="M4 44 L4 4 L8 4 L8 20 L24 4 L30 4 L14 20 L32 44 L26 44 L10 22 L8 24 L8 44 Z" stroke="#c9a87c"
+          stroke-width="1.2" fill="none" style="font-style: italic" />
+        <path d="M6 46 L6 6 L9 6 L9 19 L26 3 L31 3 L15 19 L33 46 L27 46 L11 21 L9 23 L9 46 Z" fill="#c9a87c"
+          opacity="0.15" />
+      </svg>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li class="nav-item-dropdown">
+        <a href="#services" class="nav-link-dropdown">
+          Services
+          <svg class="nav-chevron" viewBox="0 0 12 8" width="10" height="7" fill="none" stroke="currentColor"
+            stroke-width="1.5">
+            <path d="M1 6 L6 1 L11 6" />
+          </svg>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="fashion.html">Fashion</a></li>
+          <li><a href="#services">Makeup</a></li>
+          <li><a href="#services">Exclusive</a></li>
+        </ul>
+      </li>
+      <li><a href="#about">Academy</a></li>
+    </ul>
+
+    <a href="#" class="nav-book-btn">
+      Book Now
+      <!-- WhatsApp icon -->
+      <svg class="whatsapp-icon" viewBox="0 0 24 24" width="20" height="20">
+        <circle cx="12" cy="12" r="12" fill="#25D366" />
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+          fill="white" />
+      </svg>
+    </a>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-col hero-col--left">
+      <div class="hero-image-wrapper">
+        <img src="images/hero-fashion.png" alt="Fashion Designer bridal look" class="hero-img">
+      </div>
+      <h1 class="hero-title hero-title--left">FASHION DESIGNER</h1>
+    </div>
+    <div class="hero-ampersand">&amp;</div>
+    <div class="hero-col hero-col--right">
+      <div class="hero-image-wrapper">
+        <img src="images/hero-makeup.png" alt="Makeup Artist bridal look" class="hero-img">
+      </div>
+      <h1 class="hero-title hero-title--right">MAKEUP ARTIST</h1>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services" id="services">
+    <div class="services-header">
+      <h3 class="services-subtitle">WHAT WE OFFER</h3>
+      <h2 class="services-heading">EVERYTHING YOU NEED<br>TO LOOK YOUR BEST</h2>
+    </div>
+    <div class="services-grid">
+      <div class="feature-card">
+        <img src="images/gallery-3.png" alt="Fashion" class="feature-img">
+        <div class="feature-overlay">
+          <h3 class="feature-title">Fashion</h3>
+          <a href="fashion.html" class="feature-btn">EXPLORE</a>
+        </div>
+      </div>
+      <div class="feature-card">
+        <img src="images/hero-makeup.png" alt="Makeup" class="feature-img">
+        <div class="feature-overlay">
+          <h3 class="feature-title">Makeup</h3>
+          <a href="#" class="feature-btn">EXPLORE</a>
+        </div>
+      </div>
+      <div class="feature-card">
+        <img src="images/gallery-1.png" alt="Exclusive" class="feature-img">
+        <div class="feature-overlay">
+          <h3 class="feature-title">Exclusive</h3>
+          <a href="#" class="feature-btn">EXPLORE</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED LOOKS SECTION ===== -->
+
+
+  <!-- ===== CLIENTS LOVE / TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-image">
+      <h2 class="testimonials-heading">CLIENTS LOVE</h2>
+      <div class="testimonial-card">
+        <div class="testimonial-slider-viewport">
+          <div class="testimonial-track" id="testimonialTrack">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="63" height="64" viewBox="0 0 63 64" fill="none">
+                  <path
+                    d="M33.9023 10.4199V39.7549L51.7305 54.9668V51.0176L46.5352 40.2041L46.1904 39.4873H62.5V10.4199H33.9023Z"
+                    stroke="#1C1C1C" />
+                  <path
+                    d="M0.647461 16.0918V39.7559L14.9229 51.9355V48.957L10.7168 40.2041L10.3721 39.4873H23.6602V16.0918H0.647461Z"
+                    stroke="#1C1C1C" />
+                </svg>
+              </div>
+              <h3 class="testimonial-title">RECOMMEND!</h3>
+              <p class="testimonial-text">
+                “ABSOLUTELY LOVED THE OUTFIT AND MAKEUP. EVERYTHING WAS PERFECT AND STRESS-FREE.”
+              </p>
+              <hr class="testimonial-divider">
+              <div class="testimonial-footer">
+                <span class="testimonial-author">KAJAL SINGH</span>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="63" height="64" viewBox="0 0 63 64" fill="none">
+                  <path
+                    d="M33.9023 10.4199V39.7549L51.7305 54.9668V51.0176L46.5352 40.2041L46.1904 39.4873H62.5V10.4199H33.9023Z"
+                    stroke="#1C1C1C" />
+                  <path
+                    d="M0.647461 16.0918V39.7559L14.9229 51.9355V48.957L10.7168 40.2041L10.3721 39.4873H23.6602V16.0918H0.647461Z"
+                    stroke="#1C1C1C" />
+                </svg>
+              </div>
+              <h3 class="testimonial-title">REVIEW 2</h3>
+              <p class="testimonial-text">
+                “ABSOLUTELY LOVED THE OUTFIT AND MAKEUP. EVERYTHING WAS PERFECT AND STRESS-FREE.”
+              </p>
+              <hr class="testimonial-divider">
+              <div class="testimonial-footer">
+                <span class="testimonial-author">KAJAL SINGH</span>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="63" height="64" viewBox="0 0 63 64" fill="none">
+                  <path
+                    d="M33.9023 10.4199V39.7549L51.7305 54.9668V51.0176L46.5352 40.2041L46.1904 39.4873H62.5V10.4199H33.9023Z"
+                    stroke="#1C1C1C" />
+                  <path
+                    d="M0.647461 16.0918V39.7559L14.9229 51.9355V48.957L10.7168 40.2041L10.3721 39.4873H23.6602V16.0918H0.647461Z"
+                    stroke="#1C1C1C" />
+                </svg>
+              </div>
+              <h3 class="testimonial-title">REVIEW 3</h3>
+              <p class="testimonial-text">
+                “ABSOLUTELY LOVED THE OUTFIT AND MAKEUP. EVERYTHING WAS PERFECT AND STRESS-FREE.”
+              </p>
+              <hr class="testimonial-divider">
+              <div class="testimonial-footer">
+                <span class="testimonial-author">KAJAL SINGH</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button class="nav-arrow nav-arrow-prev" aria-label="Previous testimonial">
+            <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="25" cy="25" r="25" fill="#F0F0F0" />
+              <path d="M26 17 L18 25 L26 33" stroke="#A0A0A0" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M32 25 H18" stroke="#A0A0A0" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+          <button class="nav-arrow nav-arrow-next" aria-label="Next testimonial">
+            <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="25" cy="25" r="25" fill="#1C1C1C" />
+              <path d="M24 17 L32 25 L24 33" stroke="#FFF" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M18 25 H32" stroke="#FFF" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <h2 class="about-heading">ABOUT KHUSHI</h2>
+    <div class="about-content">
+      <div class="about-left">
+        <div class="about-img-1"></div>
+        <div class="about-img-2"></div>
+      </div>
+      <div class="about-right">
+        <p class="about-description">
+          Hi, I’m Khushi, a professional makeup artist passionate about enhancing natural beauty. I believe makeup
+          should feel comfortable, confidence-boosting, and true to who you are. With attention to detail and a
+          personalized approach, I create looks that are elegant, fresh, and timeless.
+        </p>
+        <a href="#" class="about-contact-btn">
+          <svg class="circular-text" viewBox="0 0 160 160" width="160" height="160">
+            <path id="circlePath" d="M 80, 80 m -50, 0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0" fill="none" />
+            <text>
+              <textPath href="#circlePath" startOffset="0%" textLength="314">CONTACT&nbsp;&nbsp;US&nbsp;&nbsp;&middot;&nbsp;&nbsp;CONTACT&nbsp;&nbsp;US&nbsp;&nbsp;&middot;&nbsp;&nbsp;</textPath>
+            </text>
+          </svg>
+          <svg class="contact-arrow" xmlns="http://www.w3.org/2000/svg" width="37" height="37" viewBox="0 0 37 37"
+            fill="none">
+            <path d="M7.62396 28.9707L28.9707 7.62396" stroke="#0A0A0A" stroke-width="2.28715" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M10.6735 7.62369L28.9707 7.62369L28.9707 25.9209" stroke="#0A0A0A" stroke-width="2.28715"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTAGRAM SECTION ===== -->
+  <section class="instagram" id="instagram">
+    <div class="instagram-frame">
+      <div class="instagram-top-section">
+        <div class="instagram-heading">
+          A LITTLE SOMETHING<br>FROM INSTAGRAM
+        </div>
+        
+        <a href="#" class="follow-us-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 6.25C9.25832 6.25 8.5333 6.46993 7.91661 6.88199C7.29993 7.29404 6.81928 7.87971 6.53545 8.56494C6.25162 9.25016 6.17736 10.0042 6.32206 10.7316C6.46675 11.459 6.8239 12.1272 7.34835 12.6517C7.8728 13.1761 8.54098 13.5333 9.26841 13.6779C9.99584 13.8226 10.7498 13.7484 11.4351 13.4645C12.1203 13.1807 12.706 12.7001 13.118 12.0834C13.5301 11.4667 13.75 10.7417 13.75 10C13.749 9.00576 13.3535 8.05253 12.6505 7.34949C11.9475 6.64645 10.9942 6.25103 10 6.25ZM10 12.5C9.50555 12.5 9.0222 12.3534 8.61107 12.0787C8.19995 11.804 7.87952 11.4135 7.6903 10.9567C7.50108 10.4999 7.45157 9.99723 7.54804 9.51227C7.6445 9.02732 7.8826 8.58186 8.23223 8.23223C8.58186 7.8826 9.02732 7.6445 9.51227 7.54804C9.99723 7.45157 10.4999 7.50108 10.9567 7.6903C11.4135 7.87952 11.804 8.19995 12.0787 8.61107C12.3534 9.0222 12.5 9.50555 12.5 10C12.5 10.663 12.2366 11.2989 11.7678 11.7678C11.2989 12.2366 10.663 12.5 10 12.5ZM13.75 1.875H6.25C5.09006 1.87624 3.97798 2.33758 3.15778 3.15778C2.33758 3.97798 1.87624 5.09006 1.875 6.25V13.75C1.87624 14.9099 2.33758 16.022 3.15778 16.8422C3.97798 17.6624 5.09006 18.1238 6.25 18.125H13.75C14.9099 18.1238 16.022 17.6624 16.8422 16.8422C17.6624 16.022 18.1238 14.9099 18.125 13.75V6.25C18.1238 5.09006 17.6624 3.97798 16.8422 3.15778C16.022 2.33758 14.9099 1.87624 13.75 1.875ZM16.875 13.75C16.875 14.5788 16.5458 15.3737 15.9597 15.9597C15.3737 16.5458 14.5788 16.875 13.75 16.875H6.25C5.4212 16.875 4.62634 16.5458 4.04029 15.9597C3.45424 15.3737 3.125 14.5788 3.125 13.75V6.25C3.125 5.4212 3.45424 4.62634 4.04029 4.04029C4.62634 3.45424 5.4212 3.125 6.25 3.125H13.75C14.5788 3.125 15.3737 3.45424 15.9597 4.04029C16.5458 4.62634 16.875 5.4212 16.875 6.25V13.75ZM15 5.9375C15 6.12292 14.945 6.30418 14.842 6.45835C14.739 6.61252 14.5926 6.73268 14.4213 6.80364C14.25 6.87459 14.0615 6.89316 13.8796 6.85699C13.6977 6.82081 13.5307 6.73152 13.3996 6.60041C13.2685 6.4693 13.1792 6.30225 13.143 6.1204C13.1068 5.93854 13.1254 5.75004 13.1964 5.57873C13.2673 5.40743 13.3875 5.26101 13.5417 5.158C13.6958 5.05498 13.8771 5 14.0625 5C14.3111 5 14.5496 5.09877 14.7254 5.27459C14.9012 5.4504 15 5.68886 15 5.9375Z" fill="#FFFBF5"/>
+          </svg>
+          <span>FOLLOW US</span>
+        </a>
+      </div>
+
+      <div class="instagram-grid-section">
+        <svg width="0" height="0" style="display: none;">
+          <symbol id="icon-play" viewBox="0 0 32 32" fill="none">
+            <path d="M16 3C13.4288 3 10.9154 3.76244 8.77759 5.1909C6.63975 6.61935 4.97351 8.64968 3.98957 11.0251C3.00563 13.4006 2.74819 16.0144 3.2498 18.5362C3.75141 21.0579 4.98953 23.3743 6.80762 25.1924C8.6257 27.0105 10.9421 28.2486 13.4638 28.7502C15.9856 29.2518 18.5995 28.9944 20.9749 28.0104C23.3503 27.0265 25.3807 25.3603 26.8091 23.2224C28.2376 21.0846 29 18.5712 29 16C28.9964 12.5533 27.6256 9.24882 25.1884 6.81163C22.7512 4.37445 19.4467 3.00364 16 3ZM21.0688 16.8225L14.5688 21.3225C14.4187 21.4263 14.2431 21.487 14.061 21.4981C13.8789 21.5093 13.6972 21.4704 13.5357 21.3856C13.3741 21.3009 13.2388 21.1736 13.1443 21.0175C13.0499 20.8614 13 20.6824 13 20.5V11.5C13 11.3176 13.0499 11.1386 13.1443 10.9825C13.2388 10.8264 13.3741 10.6991 13.5357 10.6144C13.6972 10.5296 13.8789 10.4907 14.061 10.5019C14.2431 10.513 14.4187 10.5737 14.5688 10.6775L21.0688 15.1775C21.2018 15.2695 21.3105 15.3924 21.3856 15.5357C21.4608 15.6789 21.5 15.8382 21.5 16C21.5 16.1618 21.4608 16.3211 21.3856 16.4643C21.3105 16.6076 21.2018 16.7305 21.0688 16.8225Z" fill="#FFFBF5"/>
+          </symbol>
+        </svg>
+        <div class="instagram-grid-track">
+          <!-- Posts Group 1 -->
+          <div class="insta-post post-item-1" style="background: url('images/gallery-3.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-2" style="background: url('images/gallery-1.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-3" style="background: url('images/hero-fashion.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-4" style="background: url('images/gallery-5.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-5" style="background: url('images/gallery-4.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-6" style="background: url('images/hero-makeup.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          
+          <!-- Duplicated Posts Group for smooth looping -->
+          <div class="insta-post post-item-1" style="background: url('images/gallery-3.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-2" style="background: url('images/gallery-1.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-3" style="background: url('images/hero-fashion.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-4" style="background: url('images/gallery-5.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-5" style="background: url('images/gallery-4.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+          <div class="insta-post post-item-6" style="background: url('images/hero-makeup.png') lightgray 50% / cover no-repeat;">
+            <svg class="play-btn" width="32" height="32"><use href="#icon-play"></use></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <!-- Footer Title -->
+      <h2 class="footer-title">
+        KHUSHI'S WARDR<span class="footer-o-frame"><span class="footer-o-circle">
+          <svg class="footer-o-text" viewBox="0 0 100 100" width="100" height="100">
+            <path id="footerCirclePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="none" />
+            <text>
+              <textPath href="#footerCirclePath" startOffset="0%" textLength="220" spacing="auto">CONTACT&nbsp;&nbsp;US&nbsp;&nbsp;&middot;&nbsp;&nbsp;CONTACT&nbsp;&nbsp;US&nbsp;&nbsp;&middot;&nbsp;&nbsp;</textPath>
+            </text>
+          </svg>
+          <svg class="footer-o-arrow" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <path d="M4.58077 17.4033L17.4043 4.57979" stroke="white" stroke-width="1.37395" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6.4127 4.57969L17.4043 4.57969L17.4043 15.5713" stroke="white" stroke-width="1.37395" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span></span>BE
+      </h2>
+
+      <!-- Divider -->
+      <div class="footer-divider"></div>
+
+      <!-- Bottom Section -->
+      <div class="footer-bottom">
+        <!-- Left: Logo + Tagline -->
+        <div class="footer-bottom-left">
+          <div class="footer-logo-block">
+            <img src="images/footer-logo.png" alt="Khushi's Wardrobe Logo" class="footer-image-logo">
+          </div>
+          <p class="footer-tagline">Designing outfits. Creating flawless looks.</p>
+        </div>
+
+        <!-- Right: Nav + Socials -->
+        <div class="footer-bottom-right">
+          <nav class="footer-nav">
+            <a href="#hero">HOME</a>
+            <a href="fashion.html">FASHION</a>
+            <a href="#services">MAKEUP</a>
+            <a href="#services">EXCLUSIVE</a>
+            <a href="#about">ACADEMY</a>
+          </nav>
+          <div class="footer-socials">
+            <!-- X (Twitter) -->
+            <a href="#" class="footer-social-icon" aria-label="X">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <g clip-path="url(#clip0_68_1043)">
+                  <mask id="mask0_68_1043" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+                    <path d="M24 0H0V24H24V0Z" fill="white"/>
+                  </mask>
+                  <g mask="url(#mask0_68_1043)">
+                    <path d="M16.6839 4.6875H19.1649L13.7446 10.8825L20.1211 19.3125H15.1284L11.2179 14.1998L6.74338 19.3125H4.26091L10.0584 12.6863L3.94141 4.6875H9.06088L12.5956 9.36075L16.6839 4.6875ZM15.8131 17.8275H17.1879L8.31388 6.0945H6.83863L15.8131 17.8275Z" fill="#FFFBF5"/>
+                  </g>
+                </g>
+                <defs>
+                  <clipPath id="clip0_68_1043">
+                    <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+            <!-- Facebook -->
+            <a href="#" class="footer-social-icon" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12.0137 1.99902C6.49067 1.99902 2.01367 6.47602 2.01367 11.999C2.01367 16.814 5.45868 20.888 10.0147 21.804L10.0137 14.999H8.01367V11.999H10.0137V8.99902C10.0247 7.36502 11.3147 6.01802 13.0137 5.99902H16.0137V8.99902C16.0137 8.99902 14.3097 8.99902 14.0137 8.99902C13.4947 8.99802 13.0137 9.42902 13.0137 9.99902V11.999H16.0137L15.0137 14.999H13.0137L13.0207 21.961C18.0527 21.439 22.0137 17.169 22.0137 11.999C22.0137 6.47602 17.5367 1.99902 12.0137 1.99902Z" fill="#FFFBF5"/>
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" class="footer-social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <g clip-path="url(#clip0_68_1047)">
+                  <path d="M12 2C14.717 2 15.056 2.01 16.122 2.06C17.187 2.11 17.912 2.277 18.55 2.525C19.21 2.779 19.766 3.123 20.322 3.678C20.8305 4.1779 21.224 4.78259 21.475 5.45C21.722 6.087 21.89 6.813 21.94 7.878C21.987 8.944 22 9.283 22 12C22 14.717 21.99 15.056 21.94 16.122C21.89 17.187 21.722 17.912 21.475 18.55C21.2247 19.2178 20.8311 19.8226 20.322 20.322C19.822 20.8303 19.2173 21.2238 18.55 21.475C17.913 21.722 17.187 21.89 16.122 21.94C15.056 21.987 14.717 22 12 22C9.283 22 8.944 21.99 7.878 21.94C6.813 21.89 6.088 21.722 5.45 21.475C4.78233 21.2245 4.17753 20.8309 3.678 20.322C3.16941 19.8222 2.77593 19.2175 2.525 18.55C2.277 17.913 2.11 17.187 2.06 16.122C2.013 15.056 2 14.717 2 12C2 9.283 2.01 8.944 2.06 7.878C2.11 6.812 2.277 6.088 2.525 5.45C2.77524 4.78218 3.1688 4.17732 3.678 3.678C4.17767 3.16923 4.78243 2.77573 5.45 2.525C6.088 2.277 6.812 2.11 7.878 2.06C8.944 2.013 9.283 2 12 2ZM12 7C10.6739 7 9.40215 7.52678 8.46447 8.46447C7.52678 9.40215 7 10.6739 7 12C7 13.3261 7.52678 14.5979 8.46447 15.5355C9.40215 16.4732 10.6739 17 12 17C13.3261 17 14.5979 16.4732 15.5355 15.5355C16.4732 14.5979 17 13.3261 17 12C17 10.6739 16.4732 9.40215 15.5355 8.46447C14.5979 7.52678 13.3261 7 12 7ZM18.5 6.75C18.5 6.41848 18.3683 6.10054 18.1339 5.86612C17.8995 5.6317 17.5815 5.5 17.25 5.5C16.9185 5.5 16.6005 5.6317 16.3661 5.86612C16.1317 6.10054 16 6.41848 16 6.75C16 7.08152 16.1317 7.39946 16.3661 7.63388C16.6005 7.8683 16.9185 8 17.25 8C17.5815 8 17.8995 7.8683 18.1339 7.63388C18.3683 7.39946 18.5 7.08152 18.5 6.75ZM12 9C12.7956 9 13.5587 9.31607 14.1213 9.87868C14.6839 10.4413 15 11.2044 15 12C15 12.7956 14.6839 13.5587 14.1213 14.1213C13.5587 14.6839 12.7956 15 12 15C11.2044 15 10.4413 14.6839 9.87868 14.1213C9.31607 13.5587 9 12.7956 9 12C9 11.2044 9.31607 10.4413 9.87868 9.87868C10.4413 9.31607 11.2044 9 12 9Z" fill="#FFFBF5"/>
+                </g>
+                <defs>
+                  <clipPath id="clip0_68_1047">
+                    <rect width="24" height="24" fill="white"/>
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Credits -->
+      <div class="footer-credits">Designed & Developed by <a href="#">thedesigners</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
