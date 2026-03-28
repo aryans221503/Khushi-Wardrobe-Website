@@ -1,0 +1,857 @@
+@font-face {
+  font-family: "Geist";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5.2.5/files/geist-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5.2.5/files/geist-sans-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5.2.5/files/geist-sans-latin-100-normal.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --academy: url("assets/Academy.svg");
+  --academy-w: 1440px;
+  --academy-h: 7577px;
+}
+
+html {
+  background: #fffbf5;
+}
+
+body {
+  font-family: "Geist", system-ui, sans-serif;
+  color: #0a0a0a;
+  background: #fffbf5;
+  min-width: 1440px;
+}
+
+.page {
+  position: relative;
+  width: 1440px;
+  margin: 0 auto;
+  background: #fffbf5;
+}
+
+/* Navbar — layout_D8PBED 1440×80, layout_SI9PWW */
+.navbar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1440px;
+  height: 80px;
+  z-index: 200;
+  background: #ffffff;
+}
+
+.navbar__inner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 344px;
+  padding: 16px 64px;
+  width: 1440px;
+  height: 80px;
+}
+
+/* Academy.svg rect x=64 y=19 w=42 h=42 pattern12 */
+.navbar__logo {
+  display: block;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  background-image: var(--academy);
+  background-size: var(--academy-w) var(--academy-h);
+  background-position: -64px -19px;
+  background-repeat: no-repeat;
+}
+
+.navbar__nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar__link {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5em;
+  color: #000000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.navbar__link--academy {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5em;
+  text-transform: capitalize;
+  color: #000000;
+}
+
+.navbar__link--services {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navbar__caret {
+  flex-shrink: 0;
+}
+
+/* layout_09SP35 — stroke_BQGU0O */
+.navbar__cta {
+  position: relative;
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  height: 48px;
+  border: 1px solid #0a0a0a;
+  border-radius: 40px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.navbar__cta-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #0a0a0a;
+  flex-shrink: 0;
+}
+
+.navbar__cta-label {
+  font-family: "Geist", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.3;
+  text-transform: capitalize;
+  color: #0a0a0a;
+}
+
+.navbar__wa {
+  flex-shrink: 0;
+}
+
+/* Hero — layout_UNYYXG height 788 */
+.main {
+  width: 1440px;
+}
+
+.hero {
+  position: relative;
+  width: 1440px;
+  height: 788px;
+  overflow: hidden;
+}
+
+/* Academy.svg: hero pattern0 + overlay in first 788px */
+.hero__bg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1440px;
+  height: 788px;
+  background-image: var(--academy);
+  background-size: var(--academy-w) var(--academy-h);
+  background-position: 0 0;
+  background-repeat: no-repeat;
+}
+
+/* layout_SLILRS: left 64 top 646 width 1308 align flex-end */
+.hero__title-wrap {
+  position: absolute;
+  left: 64px;
+  top: 646px;
+  width: 1308px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* style_HZGT67 */
+.hero__title {
+  max-width: 1308px;
+  font-family: "Cormorant", serif;
+  font-weight: 300;
+  font-size: 80px;
+  line-height: 1.2109999656677246em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-align: right;
+}
+
+/* Course sections — layout_3EC9Z0 gap 100px width 1440 */
+.course {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 100px;
+  width: 1440px;
+  padding-bottom: 0;
+}
+
+.main > .hero + .course {
+  margin-top: 200px;
+}
+
+.course + .course,
+.course + .instructor,
+.instructor + .insta {
+  margin-top: 200px;
+}
+
+.course__head {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 303px;
+  padding: 0 64px;
+  width: 1440px;
+}
+
+/* style_W585YX */
+.course__label--smallcaps {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.6666666666666667em;
+  font-variant: small-caps;
+  text-align: center;
+  color: #0a0a0a;
+}
+
+/* style_ZA8BLD */
+.course__label--upper {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.6666666666666667em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #0a0a0a;
+}
+
+/* style_HZGT67 + layout_PF3QSR width 817 */
+.course__headline {
+  width: 817px;
+  font-family: "Cormorant", serif;
+  font-weight: 300;
+  font-size: 80px;
+  line-height: 1.2109999656677246em;
+  text-transform: uppercase;
+  color: #0a0a0a;
+  text-align: left;
+}
+
+/* layout_T1QIUZ gap 64px */
+.course__block {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  gap: 64px;
+  width: 1440px;
+}
+
+/* layout_UQ41N8 1440×762 */
+.course__media {
+  position: relative;
+  width: 1440px;
+  height: 762px;
+  overflow: hidden;
+}
+
+/* layout_LODG3H: translate(0,1235) and translate(0,3046) in Academy.svg */
+.course__media-img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1440px;
+  height: 800px;
+  background-image: var(--academy);
+  background-size: var(--academy-w) var(--academy-h);
+  background-position: 0 -1235px;
+  background-repeat: no-repeat;
+}
+
+.course__media-img--b {
+  background-position: 0 -3046px;
+}
+
+/* layout_OX4UZ7 gap 52px padding 0 64px — content vs button */
+.course__body {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+  padding: 0 64px;
+  width: 1440px;
+  align-items: flex-start;
+}
+
+/* layout_DDR31P gap 42px — intro+lists group */
+.course__upper {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  width: 100%;
+}
+
+.course__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  width: 100%;
+}
+
+/* layout_E453XA gap 56px between list blocks */
+.course__lists {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  width: 100%;
+}
+
+.course__list-block {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+/* style_ZENZSO */
+.course__subhead {
+  font-family: "Cormorant", serif;
+  font-weight: 400;
+  font-size: 42px;
+  line-height: 0.7142857142857143em;
+  text-transform: uppercase;
+  color: #393939;
+}
+
+/* style_EVR24F */
+.course__desc {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.3em;
+  color: #393939;
+  width: 100%;
+}
+
+/* layout_3R5PH1 row gap 74px */
+.course__row-texts {
+  display: flex;
+  flex-direction: row;
+  gap: 74px;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+}
+
+.course__col-head {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.course__col-title {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.3em;
+  color: #393939;
+}
+
+.course__rule {
+  width: 100%;
+  height: 1px;
+  background: rgba(108, 108, 108, 0.68);
+}
+
+.course__col-text {
+  font-family: "Cormorant", serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.7em;
+  color: #393939;
+  white-space: pre-line;
+  flex-shrink: 0;
+}
+
+/* layout_0274S6 — button */
+.btn-enquire {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-width: 184px;
+  padding: 16px 36px;
+  border: none;
+  border-radius: 40px;
+  background: #0a0a0a;
+  cursor: pointer;
+}
+
+.btn-enquire__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fffbf5;
+  flex-shrink: 0;
+}
+
+.btn-enquire__txt {
+  min-width: 112px;
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4874999523162842em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* ABOUT — layout_WGFIYP height 1360 */
+.instructor {
+  position: relative;
+  width: 1440px;
+  height: 1360px;
+}
+
+.instructor__title {
+  position: absolute;
+  left: 292px;
+  top: 87px;
+  width: 857px;
+  height: 50px;
+  font-family: "Cormorant", serif;
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 1.2109999656677246em;
+  text-transform: uppercase;
+  color: #0a0a0a;
+}
+
+.instructor__bio {
+  position: absolute;
+  left: 828px;
+  top: 287px;
+  width: 502px;
+  height: 324px;
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.5em;
+  text-transform: uppercase;
+  color: #818181;
+}
+
+/* Academy.svg: pattern3 x=184 y=4897; pattern4 x=454 y=5437 */
+.instructor__photo--main {
+  position: absolute;
+  left: 184px;
+  top: 287px;
+  width: 410px;
+  height: 588px;
+  background-image: var(--academy);
+  background-size: var(--academy-w) var(--academy-h);
+  background-position: -184px -4897px;
+  background-repeat: no-repeat;
+}
+
+.instructor__photo--small {
+  position: absolute;
+  left: 454px;
+  top: 827px;
+  width: 310px;
+  height: 446px;
+  background-image: var(--academy);
+  background-size: var(--academy-w) var(--academy-h);
+  background-position: -454px -5437px;
+  background-repeat: no-repeat;
+}
+
+.instructor__orbit {
+  position: absolute;
+  left: 1094px;
+  top: 628px;
+  width: 160.1px;
+  height: 160.1px;
+}
+
+.instructor__orbit-svg {
+  display: block;
+  width: 160.1px;
+  height: 160.1px;
+}
+
+.instructor__orbit-txt {
+  font-family: "Outfit", sans-serif;
+  font-size: 10.991595268249512px;
+  letter-spacing: 0.02em;
+}
+
+.instructor__orbit-arrow {
+  position: absolute;
+  left: 62.52px;
+  top: 62.52px;
+  width: 36.59px;
+  height: 36.59px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Instagram — layout_LCJD5M width 1312 gap 100, centered in 1440 */
+.insta {
+  width: 1440px;
+  display: flex;
+  justify-content: center;
+}
+
+.insta__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 100px;
+  width: 1312px;
+}
+
+/* layout_JB231N width 880 gap 56px */
+.insta__head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+  width: 880px;
+  margin: 0 auto;
+}
+
+/* style_DU30NP */
+.insta__title {
+  font-family: "Cormorant", serif;
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 1.2109999656677246em;
+  text-align: center;
+  color: #0a0a0a;
+  width: 100%;
+}
+
+/* layout_Y9C459 */
+.btn-insta {
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 36px;
+  border: none;
+  border-radius: 40px;
+  background: #0a0a0a;
+  cursor: pointer;
+}
+
+.btn-insta__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fffbf5;
+  flex-shrink: 0;
+}
+
+.btn-insta__lbl {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.6999999455043249em;
+  text-transform: uppercase;
+  color: #fffbf5;
+}
+
+.btn-insta__ig {
+  flex-shrink: 0;
+}
+
+/* layout_ZIZ37L 1312×300 */
+.insta__grid {
+  position: relative;
+  width: 1312px;
+  height: 300px;
+}
+
+.insta__cell {
+  position: absolute;
+  width: 198px;
+  box-sizing: border-box;
+}
+
+.insta__cell--t0 {
+  top: 0;
+  height: 300px;
+}
+
+.insta__cell--t120 {
+  top: 120px;
+  height: 180px;
+}
+
+.insta__cell:nth-child(1) {
+  left: 0;
+}
+.insta__cell:nth-child(2) {
+  left: 222px;
+}
+.insta__cell:nth-child(3) {
+  left: 444px;
+}
+.insta__cell:nth-child(4) {
+  left: 666px;
+}
+.insta__cell:nth-child(5) {
+  left: 888px;
+}
+.insta__cell:nth-child(6) {
+  left: 1110px;
+}
+
+.insta__ph {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  background-image: var(--academy);
+  background-size: var(--academy-w) var(--academy-h);
+  background-repeat: no-repeat;
+}
+
+.insta__play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  pointer-events: none;
+}
+
+/* Academy.svg SOCIAL MEDIA row y≈6517 (pattern5–10) */
+.insta__ph--1 {
+  background-position: -64px -6517px;
+}
+.insta__ph--2 {
+  background-position: -286px -6637px;
+}
+.insta__ph--3 {
+  background-position: -508px -6517px;
+}
+.insta__ph--4 {
+  background-position: -730px -6517px;
+}
+.insta__ph--5 {
+  background-position: -952px -6637px;
+}
+.insta__ph--6 {
+  background-position: -1174px -6517px;
+}
+
+
+/* Footer — layout_85YPUS height 560 */
+.footer {
+  position: relative;
+  width: 1440px;
+  height: 560px;
+  background: #222222;
+  margin-top: 175px;
+}
+
+.footer__brand {
+  position: absolute;
+  left: 71px;
+  top: 23px;
+  width: 1298px;
+  height: 182px;
+  font-family: "Cormorant", serif;
+  font-weight: 300;
+  font-size: 150px;
+  line-height: 1.210999959309896em;
+  letter-spacing: -0.02em;
+  color: #fffbf5;
+  overflow: hidden;
+}
+
+.footer__line {
+  position: absolute;
+  left: 64px;
+  top: 289px;
+  width: 1312px;
+  height: 1px;
+  background: rgba(255, 251, 245, 0.3);
+}
+
+.footer__row {
+  position: absolute;
+  left: 64px;
+  top: 325px;
+  width: 1312px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 346px;
+}
+
+.footer__left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 361px;
+}
+
+/* Academy.svg rect x=64 y=7342 w=150 h=81 pattern11 */
+.footer__logo {
+  display: block;
+  width: 150px;
+  height: 81px;
+  background-image: var(--academy);
+  background-size: var(--academy-w) var(--academy-h);
+  background-position: -64px -7342px;
+  background-repeat: no-repeat;
+}
+
+.footer__tag {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.2999999788072374em;
+  color: rgba(255, 251, 245, 0.6);
+}
+
+.footer__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 32px;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+}
+
+.footer__links a {
+  font-family: "Geist", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.2999999788072374em;
+  color: rgba(255, 251, 245, 0.6);
+  text-decoration: none;
+}
+
+.footer__links--caps {
+  text-transform: uppercase;
+}
+
+.footer__social {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 16px;
+  width: 100%;
+}
+
+.footer__soc {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* layout_0RWWTP — orange circle 106×106 at 1123, 64 */
+.footer__orb {
+  position: absolute;
+  left: 1123px;
+  top: 64px;
+  width: 106px;
+  height: 106px;
+  border-radius: 54.957977294921875px;
+  background: #e3572b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6.411763668060303px;
+  box-sizing: border-box;
+}
+
+.footer__orb-svg {
+  position: absolute;
+  width: 96.18px;
+  height: 96.18px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.footer__orb-txt {
+  font-family: "Outfit", sans-serif;
+  font-size: 11px;
+}
+
+.footer__orb-ar {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.footer__credit {
+  position: absolute;
+  left: 638px;
+  top: 533px;
+  width: 165px;
+  height: 13px;
+  font-family: "Geist", sans-serif;
+  font-weight: 100;
+  font-size: 10px;
+  line-height: 1.3em;
+  letter-spacing: -0.02em;
+  color: #fffbf5;
+}
