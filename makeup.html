@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khushi's Wardrobe | Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Oooh+Baby&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600&family=Outfit:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="makeup.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg class="nav-logo-icon" viewBox="0 0 40 48" width="32" height="38" fill="none">
+        <path d="M4 44 L4 4 L8 4 L8 20 L24 4 L30 4 L14 20 L32 44 L26 44 L10 22 L8 24 L8 44 Z" stroke="#c9a87c" stroke-width="1.2" fill="none" style="font-style: italic" />
+        <path d="M6 46 L6 6 L9 6 L9 19 L26 3 L31 3 L15 19 L33 46 L27 46 L11 21 L9 23 L9 46 Z" fill="#c9a87c" opacity="0.15" />
+      </svg>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-item-dropdown">
+        <a href="#services" class="nav-link-dropdown">
+          Services
+          <svg class="nav-chevron" viewBox="0 0 12 8" width="10" height="7" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M1 6 L6 1 L11 6" />
+          </svg>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a href="fashion.html">Fashion</a></li>
+          <li><a href="makeup.html">Makeup</a></li>
+          <li><a href="index.html#services">Exclusive</a></li>
+        </ul>
+      </li>
+      <li><a href="academy.html">Academy</a></li>
+    </ul>
+
+    <a href="#" class="nav-book-btn">
+      Book Now
+      <svg class="whatsapp-icon" viewBox="0 0 24 24" width="20" height="20">
+        <circle cx="12" cy="12" r="12" fill="#25D366" />
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="white" />
+      </svg>
+    </a>
+  </nav>
+
+  <!-- ===== MAKEUP HERO ===== -->
+  <section class="makeup-hero">
+    <div class="makeup-hero-content">
+      <h1 class="makeup-hero-title">
+        MAKEUP THAT MAKES<br>YOU FEEL LIKE YOU
+      </h1>
+      <a href="#" class="makeup-hero-btn">BOOK MAKEUP</a>
+    </div>
+  </section>
+
+  <section class="what-we-design">
+    <div class="what-we-design-container">
+      <h2 class="what-we-design-subtitle">MAKEUP SERVICES</h2>
+      <h3 class="what-we-design-title">MAKEUP FOR EVERY<br>OCCASION</h3>
+    </div>
+  </section>
+
+  <!-- ===== ACCORDION + IMAGE SECTION ===== -->
+  <section class="occasion-section">
+    <div class="occasion-frame">
+      <!-- Accordion -->
+      <div class="occasion-accordion">
+
+        <!-- Item 1 - Open by default -->
+        <div class="accordion-item active" id="accordion-item-1">
+          <div class="accordion-header" data-index="0">
+            <span class="accordion-icon">
+              <!-- Minus icon (active) -->
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <!-- Plus icon (inactive) -->
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">THE LUXURY BRIDAL GLAM</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Full bridal makeup with premium luxury products, advanced hairstyling, and draping. Includes lashes and lenses for an elegant finish, extensions or other add-ons are extra.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="accordion-item" id="accordion-item-2">
+          <div class="accordion-header" data-index="1">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">GRAND ENGAGEMENT & RECEPTION AESTHETICS</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Sophisticated makeup and hairstyling for engagement ceremonies and grand receptions. Features elegant draping and professional finishing touches.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="accordion-item" id="accordion-item-3">
+          <div class="accordion-header" data-index="2">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">HD & AIRBRUSH LUMINOSITY</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">High-definition and airbrush makeup for a flawless, camera-ready finish. Perfect for photography and videography with long-lasting coverage.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="accordion-item" id="accordion-item-4">
+          <div class="accordion-header" data-index="3">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">ELITE PARTY & EVENT ARTISTRY</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Glamorous makeup and styling for parties and special events. Customized looks that match your outfit and event theme.</p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="accordion-item" id="accordion-item-5">
+          <div class="accordion-header" data-index="4">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">MEN'S GROOMING & ESSENTIALS</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Professional grooming services for men including makeup, hairstyling, and beard grooming for weddings and special occasions.</p>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="accordion-item" id="accordion-item-6">
+          <div class="accordion-header" data-index="5">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">HIGH FASHION & EDITORIAL ARTISTRY</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Bold and creative makeup looks for fashion shoots, editorial work, and runway shows. Avant-garde styling with premium products.</p>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="accordion-item" id="accordion-item-7">
+          <div class="accordion-header" data-index="6">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">PREMIUM BRIDAL MEHNDI</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Intricate and traditional mehndi designs for brides. Featuring premium quality henna and customized patterns for your special day.</p>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="accordion-item" id="accordion-item-8">
+          <div class="accordion-header" data-index="7">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">PRE WEDDING & MATERNITY LOOK</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Beautiful and comfortable makeup for pre-wedding shoots and maternity photoshoots. Soft, natural looks that enhance your glow.</p>
+          </div>
+        </div>
+
+        <!-- Item 9 -->
+        <div class="accordion-item" id="accordion-item-9">
+          <div class="accordion-header" data-index="8">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">WATERPROOF MAKEUP</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Long-lasting waterproof makeup perfect for outdoor events, beach weddings, or ceremonies where durability is essential.</p>
+          </div>
+        </div>
+
+        <!-- Item 10 -->
+        <div class="accordion-item" id="accordion-item-10">
+          <div class="accordion-header" data-index="9">
+            <span class="accordion-icon">
+              <svg class="icon-minus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#E8A57B"/>
+              </svg>
+              <svg class="icon-plus" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M29.25 4.5H6.75C6.15326 4.5 5.58097 4.73705 5.15901 5.15901C4.73705 5.58097 4.5 6.15326 4.5 6.75V29.25C4.5 29.8467 4.73705 30.419 5.15901 30.841C5.58097 31.2629 6.15326 31.5 6.75 31.5H29.25C29.8467 31.5 30.419 31.2629 30.841 30.841C31.2629 30.419 31.5 29.8467 31.5 29.25V6.75C31.5 6.15326 31.2629 5.58097 30.841 5.15901C30.419 4.73705 29.8467 4.5 29.25 4.5ZM23.625 19.125H19.125V23.625C19.125 23.9234 19.0065 24.2095 18.7955 24.4205C18.5845 24.6315 18.2984 24.75 18 24.75C17.7016 24.75 17.4155 24.6315 17.2045 24.4205C16.9935 24.2095 16.875 23.9234 16.875 23.625V19.125H12.375C12.0766 19.125 11.7905 19.0065 11.5795 18.7955C11.3685 18.5845 11.25 18.2984 11.25 18C11.25 17.7016 11.3685 17.4155 11.5795 17.2045C11.7905 16.9935 12.0766 16.875 12.375 16.875H16.875V12.375C16.875 12.0766 16.9935 11.7905 17.2045 11.5795C17.4155 11.3685 17.7016 11.25 18 11.25C18.2984 11.25 18.5845 11.3685 18.7955 11.5795C19.0065 11.7905 19.125 12.0766 19.125 12.375V16.875H23.625C23.9234 16.875 24.2095 16.9935 24.4205 17.2045C24.6315 17.4155 24.75 17.7016 24.75 18C24.75 18.2984 24.6315 18.5845 24.4205 18.7955C24.2095 19.0065 23.9234 19.125 23.625 19.125Z" fill="#393939"/>
+              </svg>
+            </span>
+            <span class="accordion-title">DEWY FINISH MAKEUP</span>
+          </div>
+          <div class="accordion-body">
+            <p class="accordion-description">Fresh, luminous makeup with a dewy finish for a natural, radiant glow. Perfect for daytime events and contemporary looks.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Image -->
+      <div class="occasion-image"></div>
+    </div>
+  </section>
+
+  <!-- ===== INCLUSIONS / EXCLUSIONS SECTION ===== -->
+  <section class="inclusions-section">
+    <div class="inclusions-frame">
+      <div class="inclusions-columns">
+
+      <!-- Column 1 — What's Included -->
+      <div class="inclusions-col inclusions-col--included">
+        <h3 class="inclusions-col-title">WHAT'S INCLUDED</h3>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick1)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick1"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Flawless HD / Airbrush Makeup</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick2)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick2"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Skin Preparation & Priming</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick3)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick3"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Long-Lasting Base Application</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick4)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick4"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Advanced Saree / Dupatta Draping</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick5)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick5"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Soft Glam / Defined Eye Styling</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick6)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick6"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">High-Quality Premium Products</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick7)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick7"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Basic Hair Styling (as per look)</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick8)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick8"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Touch-up Guidance</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-tick9)"><path d="M6.75078 12.1502L3.60078 9.0002L2.55078 10.0502L6.75078 14.2502L15.7508 5.2502L14.7008 4.2002L6.75078 12.1502Z" fill="#1FAF38"/></g>
+            <defs><clipPath id="clip-tick9"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Consultation Before the Event</span>
+        </div>
+      </div>
+
+      <!-- Column 2 — What's Not Included -->
+      <div class="inclusions-col inclusions-col--excluded">
+        <h3 class="inclusions-col-title">WHAT'S NOT INCLUDED</h3>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross1)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross1"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Hair Extensions</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross2)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross2"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Nail Services</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross3)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross3"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Outfit / Blouse Stitching</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross4)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross4"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Transportation Charges</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross5)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross5"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Additional Touch-up Hours</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross6)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross6"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Lashes (Available as Add-On)</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross7)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross7"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Contact Lenses (Available as Add-On)</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross8)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross8"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Jewelry Rentals (unless separately booked)</span>
+        </div>
+
+        <div class="inclusions-point">
+          <svg class="inclusions-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <g clip-path="url(#clip-cross9)"><path d="M14.25 4.8075L13.1925 3.75L9 7.9425L4.8075 3.75L3.75 4.8075L7.9425 9L3.75 13.1925L4.8075 14.25L9 10.0575L13.1925 14.25L14.25 13.1925L10.0575 9L14.25 4.8075Z" fill="#E3572B"/></g>
+            <defs><clipPath id="clip-cross9"><rect width="18" height="18" fill="white"/></clipPath></defs>
+          </svg>
+          <span class="inclusions-text">Mehndi Services (unless separately booked)</span>
+        </div>
+      </div>
+      </div>
+
+      <!-- Bottom text -->
+      <p class="inclusions-bottom-text">* Free Trial Makeup (available upon request, extra charges apply)</p>
+
+      <!-- Enquire Now Button -->
+      <a href="#" class="inclusions-enquire-btn" id="enquire-now-btn">ENQUIRE NOW</a>
+    </div>
+  </section>
+
+<script src="makeup.js"></script>
+</body>
+</html>

@@ -5,6 +5,7 @@
   font-style: normal;
   font-display: swap;
 }
+
 @font-face {
   font-family: "Geist";
   src: url("https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5.2.5/files/geist-sans-latin-500-normal.woff2") format("woff2");
@@ -12,6 +13,7 @@
   font-style: normal;
   font-display: swap;
 }
+
 @font-face {
   font-family: "Geist";
   src: url("https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5.2.5/files/geist-sans-latin-100-normal.woff2") format("woff2");
@@ -217,13 +219,13 @@ body {
   padding-bottom: 0;
 }
 
-.main > .hero + .course {
+.main>.hero+.course {
   margin-top: 200px;
 }
 
-.course + .course,
-.course + .instructor,
-.instructor + .insta {
+.course+.course,
+.course+.instructor,
+.instructor+.insta {
   margin-top: 200px;
 }
 
@@ -627,18 +629,23 @@ body {
 .insta__cell:nth-child(1) {
   left: 0;
 }
+
 .insta__cell:nth-child(2) {
   left: 222px;
 }
+
 .insta__cell:nth-child(3) {
   left: 444px;
 }
+
 .insta__cell:nth-child(4) {
   left: 666px;
 }
+
 .insta__cell:nth-child(5) {
   left: 888px;
 }
+
 .insta__cell:nth-child(6) {
   left: 1110px;
 }
@@ -673,18 +680,23 @@ body {
 .insta__ph--1 {
   background-position: -64px -6517px;
 }
+
 .insta__ph--2 {
   background-position: -286px -6637px;
 }
+
 .insta__ph--3 {
   background-position: -508px -6517px;
 }
+
 .insta__ph--4 {
   background-position: -730px -6517px;
 }
+
 .insta__ph--5 {
   background-position: -952px -6637px;
 }
+
 .insta__ph--6 {
   background-position: -1174px -6517px;
 }

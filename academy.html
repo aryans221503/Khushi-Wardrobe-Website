@@ -8,20 +8,30 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;1,300&family=Outfit:wght@400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="academy.css" />
 </head>
 <body>
   <div class="page" id="page">
     <header class="navbar" aria-label="Primary">
       <div class="navbar__inner">
         <span class="navbar__logo" role="img" aria-label="Khushi's Wardrobe logo"></span>
-        <nav class="navbar__nav">
-          <a class="navbar__link" href="#">Home</a>
-          <span class="navbar__link navbar__link--services">
-            Services
-            <svg class="navbar__caret" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="#000" stroke-width="1.5"/></svg>
-          </span>
-          <a class="navbar__link navbar__link--academy" href="#">Academy</a>
-        </nav>
+        <ul class="navbar__nav nav-links" style="list-style: none; margin: 0; padding: 0;">
+          <li><a class="navbar__link" href="index.html">Home</a></li>
+          <li class="navbar__link navbar__link--services nav-item-dropdown" style="display: flex; align-items: center; cursor: pointer;">
+            <a href="index.html#services" class="nav-link-dropdown" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 6px;">
+              Services
+              <svg class="nav-chevron" viewBox="0 0 12 8" width="10" height="7" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M1 6 L6 1 L11 6" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="fashion.html">Fashion</a></li>
+              <li><a href="index.html#services">Makeup</a></li>
+              <li><a href="index.html#services">Exclusive</a></li>
+            </ul>
+          </li>
+          <li><a class="navbar__link navbar__link--academy" href="academy.html">Academy</a></li>
+        </ul>
         <button type="button" class="navbar__cta">
           <span class="navbar__cta-dot" aria-hidden="true"></span>
           <span class="navbar__cta-label">book now</span>
@@ -214,11 +224,11 @@
           </div>
           <div class="footer__right">
             <div class="footer__links">
-              <a href="#">HOME</a>
-              <a href="#">FASHION</a>
-              <a href="#">MAKEUP</a>
-              <a class="footer__links--caps" href="#">Exclusive</a>
-              <a class="footer__links--caps" href="#">academy</a>
+              <a href="index.html">HOME</a>
+              <a href="fashion.html">FASHION</a>
+              <a href="index.html#services">MAKEUP</a>
+              <a class="footer__links--caps" href="index.html#services">Exclusive</a>
+              <a class="footer__links--caps" href="academy.html">academy</a>
             </div>
             <div class="footer__social">
               <a href="#" class="footer__soc" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="#FFFBF5"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zm6.4-8.9a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
@@ -241,5 +251,6 @@
     </main>
   </div>
   <script src="main.js"></script>
+  <script src="academy.js"></script>
 </body>
 </html>

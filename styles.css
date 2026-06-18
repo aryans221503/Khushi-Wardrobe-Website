@@ -262,8 +262,6 @@ ul {
 .hero-title {
   position: absolute;
   color: #FFF;
-  leading-trim: both;
-  text-edge: cap;
   font-family: 'Cormorant';
   font-size: clamp(48px, 4vw, 68px);
   font-style: italic;
@@ -281,10 +279,8 @@ ul {
   padding-left: 10px;
   max-width: 100%;
   color: #FFF;
-  leading-trim: both;
-  text-edge: cap;
-  font-family: Cormorant;
-  font-size: 80px;
+  font-family: 'Cormorant';
+  font-size: 75px;
   font-style: italic;
   font-weight: 600;
   line-height: normal;
@@ -297,10 +293,8 @@ ul {
   left: 50px;
   max-width: 100%;
   color: #FFF;
-  leading-trim: both;
-  text-edge: cap;
   font-family: Cormorant;
-  font-size: 80px;
+  font-size: 75px;
   font-style: italic;
   font-weight: 600;
   line-height: normal;
@@ -316,8 +310,6 @@ ul {
   transform: translate(-50%, -50%);
   z-index: 10;
   color: #FFF;
-  leading-trim: both;
-  text-edge: cap;
   font-family: "Oooh Baby";
   font-size: 100px;
   font-style: normal;
@@ -986,17 +978,18 @@ ul {
 .footer-title {
   color: #FFFBF5;
   font-family: 'Cormorant';
-  font-size: clamp(40px, 8.5vw, 150px);
+  font-size: 150px;
   font-style: italic;
   font-weight: 300;
-  line-height: 1;
+  line-height: normal;
   letter-spacing: -3px;
-  margin: 0 0 71px 0; /* Only bottom margin for gap */
-  padding-top: 23px; /* 23px from the top inner edge */
+  margin: 0;
+  padding: 0;
   text-align: left;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 40px;
   width: 100%;
   white-space: nowrap;
 }
@@ -1014,7 +1007,7 @@ ul {
   border-radius: 54.958px;
   background: #E3572B;
   vertical-align: middle;
-  margin: 0 -2px;
+  margin: 0 -10px;
   position: relative;
   top: -8px;
   cursor: pointer;
